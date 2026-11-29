@@ -11,6 +11,7 @@ require("config.undotree")
 require("config.mini")
 require("config.dadbod")
 require("config.inline-diagnostic")
+require("config.lsp")
 
 vim.api.nvim_create_user_command("NewIpynb", function(opts)
   local filename = opts.args
