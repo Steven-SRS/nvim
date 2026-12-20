@@ -12,6 +12,7 @@ require("config.mini")
 require("config.dadbod")
 require("config.inline-diagnostic")
 require("config.lsp")
+require("config.mermaid")
 
 vim.api.nvim_create_user_command("NewIpynb", function(opts)
   local filename = opts.args
