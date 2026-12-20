@@ -15,4 +15,14 @@ return {
       lsp_format = "fallback",
     },
   },
+  keys = {
+    {
+      "<leader>f",
+      function()
+        require("conform").format({ async = true, lsp_format = "fallback" })
+      end,
+      mode = { "n", "v" },
+      desc = "Format buffer",
+    },
+  },
 }
